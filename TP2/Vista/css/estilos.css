@@ -1,0 +1,6 @@
+body{font-family:Arial,sans-serif}
+a{margin:5px; padding:5px 10px; text-decoration:none; background:#007BFF; color:white; border-radius:4px}
+a:hover{background:#0056b3}
+.panel{border:1px solid #ddd;border-radius:.25rem;margin-bottom:1rem}
+.panel-heading{background:#f7f7f7;border-bottom:1px solid #ddd;padding:.75rem 1rem;font-weight:600}
+.panel-body{padding:1rem}
